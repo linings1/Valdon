@@ -5,6 +5,23 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const port = Number(process.env.PORT) || 8080;
 
+/** 301 redirects for local dev (mirrors .htaccess) */
+function redirectFor(urlPath) {
+  const path = urlPath.split('?')[0].replace(/\/$/, '') || '/';
+  const key = path.toLowerCase();
+  const map = {
+    '/stoki.html': '/produkti.html',
+    '/stoki': '/produkti.html',
+    '/cvetq.html': '/cvetya.html',
+    '/pametnicikatalog.html': '/pametnici-katalog.html',
+    '/aboutus.html': '/za-nas.html',
+    '/contact.html': '/kontakti.html',
+    '/services.html': '/uslugi.html',
+    '/bezplatengrob.html': '/bezplaten-grob.html',
+  };
+  return map[key] || map[path];
+}
+
 const types = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -22,6 +39,12 @@ const types = {
 http
   .createServer((req, res) => {
     let urlPath = decodeURIComponent(req.url.split('?')[0]);
+    const redirectTarget = redirectFor(urlPath);
+    if (redirectTarget) {
+      res.writeHead(301, { Location: redirectTarget });
+      res.end();
+      return;
+    }
     if (urlPath === '/') urlPath = '/index.html';
     const rel = urlPath.replace(/^\//, '').replace(/\.\./g, '');
     const file = path.join(root, rel);
