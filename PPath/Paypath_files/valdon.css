@@ -3324,6 +3324,16 @@ a {
     }
 }
 
+.valdon-services.valdon-services--hub {
+    grid-auto-flow: row;
+}
+
+@media (min-width: 640px) {
+    .valdon-services.valdon-services--hub {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 /* PDF correction pass: section tones, CTAs, sticky tabs */
 .valdon-section--taupe {
     background: var(--valdon-taupe);
