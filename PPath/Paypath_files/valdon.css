@@ -530,7 +530,7 @@ a {
 
 @media (max-width: 767px) {
     .valdon-hero-full-img {
-        aspect-ratio: 2078 / 757;
+        aspect-ratio: 1767 / 890;
     }
 
     .valdon-hero-overlay {
@@ -561,6 +561,12 @@ a {
 
 #kakvo-da-napravim {
     padding-top: 1.5rem;
+}
+
+@media (max-width: 767px) {
+    #kakvo-da-napravim {
+        padding-top: 0.45rem;
+    }
 }
 
 .valdon-section-title {
@@ -1203,6 +1209,13 @@ a {
     margin: 0.85rem 0 0;
 }
 
+.valdon-doc-doctor-note {
+    margin: 0.45rem 0 0;
+    font-size: 0.86rem;
+    font-style: italic;
+    color: var(--valdon-text-muted);
+}
+
 .valdon-doc-hospital-note a {
     color: var(--valdon-gold-light);
     text-decoration: underline;
@@ -1238,6 +1251,7 @@ a {
     text-align: center;
     margin: 2.25rem 0 0;
 }
+
 
 .valdon-service-highlight {
     margin-bottom: 2.5rem;
@@ -2781,7 +2795,7 @@ a {
 
 .valdon-stoki-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 1rem;
 }
 
@@ -2814,8 +2828,11 @@ a {
 
 .valdon-stoki-card img {
     width: 100%;
+    height: auto;
     aspect-ratio: 4 / 3;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
+    background: #e4d9c8;
     display: block;
 }
 
@@ -2830,6 +2847,16 @@ a {
 
 .valdon-services--hub {
     grid-template-columns: repeat(2, 1fr);
+}
+
+.valdon-services--hub .valdon-service-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center;
+    background: #e4d9c8;
+    display: block;
 }
 
 @media (min-width: 768px) {
@@ -2908,7 +2935,7 @@ a {
 
 .valdon-death-tab {
     appearance: none;
-    border: 0;
+    border: 1px solid #534741;
     outline: none;
     box-shadow: none;
     background: #efe6d7;
@@ -2920,7 +2947,7 @@ a {
     font-weight: 600;
     letter-spacing: 0.03em;
     text-transform: none;
-    padding: 0.55rem 1.15rem;
+    padding: 0.55rem 1.7rem;
     border-radius: 999px;
     transition: background 0.2s ease, color 0.2s ease;
 }
@@ -3008,8 +3035,8 @@ a {
 
 .valdon-death-guide {
     flex: 0 0 auto;
-    width: min(40rem, 86%);
-    max-width: 40rem;
+    width: min(46rem, 92%);
+    max-width: 46rem;
     box-sizing: border-box;
     margin: 0;
     padding: clamp(1.15rem, 3vw, 1.75rem);
@@ -3077,7 +3104,7 @@ a {
 
     .valdon-death-tab {
         font-size: 0.88rem;
-        padding: 0.45rem 0.85rem;
+        padding: 0.5rem 1.25rem;
     }
 
     .valdon-death-arrow {
@@ -3546,5 +3573,42 @@ a {
 .valdon-about-block p,
 .valdon-about-list li {
     color: var(--valdon-text-dark);
+}
+
+.valdon-section--brown {
+    background: #77614D;
+    color: var(--valdon-cream);
+}
+
+.valdon-section--brown .valdon-section-title,
+.valdon-section--brown .valdon-about-lead,
+.valdon-section--brown .valdon-about-subtitle,
+.valdon-section--brown .valdon-about-prose,
+.valdon-section--brown .valdon-about-prose p,
+.valdon-section--brown .valdon-about-prose strong,
+.valdon-section--brown .valdon-about-block p {
+    color: var(--valdon-cream);
+}
+
+.valdon-section--brown .valdon-title-ornament {
+    border-color: rgba(242, 234, 220, 0.45);
+}
+
+.valdon-section--brown .valdon-about-list li,
+.valdon-section--brown .valdon-about-phone,
+.valdon-section--brown .valdon-about-notice,
+.valdon-section--brown .valdon-review-card {
+    background: #D8CDBB;
+    border-color: rgba(83, 71, 65, 0.22);
+}
+
+.valdon-section--brown .valdon-za-nas-reviews {
+    margin: 2.75rem 0 0.5rem;
+}
+
+.valdon-section--brown .valdon-reviews-google-summary,
+.valdon-section--brown .valdon-reviews-google-rating,
+.valdon-section--brown .valdon-reviews-google-cta .valdon-service-link {
+    color: var(--valdon-cream);
 }
 
