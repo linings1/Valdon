@@ -150,9 +150,9 @@ a {
 }
 
 .valdon-logo-img--header {
-    height: 48px;
+    height: 36px;
     width: auto;
-    max-width: min(168px, 44vw);
+    max-width: min(126px, 36vw);
     object-fit: contain;
     object-position: left center;
     display: block;
@@ -1543,7 +1543,7 @@ a {
 }
 
 .valdon-footer-logo-img {
-    width: min(220px, 85%);
+    width: min(200px, 78%);
     height: auto;
     margin: 0 auto 0.75rem;
     display: block;
@@ -2293,7 +2293,7 @@ a {
 
 @media (min-width: 992px) {
     .valdon-monument-hero {
-        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
         align-items: stretch;
     }
 
@@ -2312,11 +2312,15 @@ a {
 
     .valdon-monument-compare-after {
         position: absolute;
-        inset: 0;
-        width: 100%;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 116%;
         height: 100%;
         min-height: 0;
+        max-width: none;
         object-fit: cover;
+        object-position: left center;
     }
 
     .valdon-monument-hero-panel {
@@ -2471,10 +2475,12 @@ a {
 
 .valdon-monument-compare-after {
     display: block;
-    width: 100%;
+    width: 116%;
+    max-width: none;
     height: 100%;
     min-height: 280px;
     object-fit: cover;
+    object-position: left center;
 }
 
 .valdon-monument-compare-before {
@@ -3153,6 +3159,23 @@ a {
     margin-right: auto;
 }
 
+.valdon-nekro-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0 auto 1.5rem;
+    max-width: 46rem;
+}
+
+.valdon-nekro-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #fff;
+    border: 1px solid var(--valdon-border);
+    border-radius: 6px;
+}
+
 .valdon-contact-list--page {
     max-width: 28rem;
     margin: 0 auto 2rem;
@@ -3241,8 +3264,8 @@ a {
     }
 
     .valdon-logo-img--header {
-        height: 38px;
-        max-width: min(132px, 38vw);
+        height: 30px;
+        max-width: min(104px, 32vw);
     }
 
     .valdon-menu-toggle {
@@ -3598,5 +3621,61 @@ a {
 .valdon-section--brown .valdon-reviews-google-rating,
 .valdon-section--brown .valdon-reviews-google-cta .valdon-service-link {
     color: var(--valdon-cream);
+}
+
+.valdon-offer-price {
+    margin: 0.9rem 0 0;
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--valdon-gold-light);
+}
+
+.valdon-offer-kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--valdon-gold-light);
+}
+
+.valdon-offer-frames {
+    display: grid;
+    gap: 1rem;
+    margin: 0 0 1.75rem;
+}
+
+@media (min-width: 720px) {
+    .valdon-offer-frames {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.valdon-offer-frames img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #fff;
+    border: 1px solid var(--valdon-border);
+    border-radius: 6px;
+}
+
+.valdon-offer-texts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.85rem;
+}
+
+.valdon-offer-texts li {
+    background: var(--valdon-bg-card);
+    border: 1px solid var(--valdon-border);
+    border-radius: 8px;
+    padding: 1rem 1.15rem 1.1rem;
+}
+
+.valdon-offer-texts p {
+    margin: 0.35rem 0 0;
 }
 

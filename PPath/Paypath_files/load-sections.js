@@ -41,7 +41,7 @@
         await loadScript('./Paypath_files/jquery.js.download');
         await loadScript('./Paypath_files/slick.min.js.download');
         await loadScript('./Paypath_files/aos.js.download');
-        await loadScript('./Paypath_files/valdon-init.js');
+        await loadScript('./Paypath_files/valdon-init.js?v=20261201c');
     }
 
     injectSections()

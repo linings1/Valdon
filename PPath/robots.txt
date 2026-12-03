@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /panahida-oferta.html
 
 Sitemap: https://www.valdon.bg/sitemap.xml
