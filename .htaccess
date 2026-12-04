@@ -1,0 +1,23 @@
+# Стари адреси → нов сайт (valdon.bg)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Старо „Стоки“ → Продукти
+    RewriteRule ^stoki\.html$ /produkti.html [R=301,L,NC]
+    RewriteRule ^stoki/?$ /produkti.html [R=301,L,NC]
+
+    # Други често ползвани стари линкове
+    RewriteRule ^cvetq\.html$ /cvetya.html [R=301,L,NC]
+    RewriteRule ^pametniciKatalog\.html$ /pametnici-katalog.html [R=301,L,NC]
+    RewriteRule ^aboutUs\.html$ /za-nas.html [R=301,L,NC]
+    RewriteRule ^contact\.html$ /kontakti.html [R=301,L,NC]
+    RewriteRule ^services\.html$ /uslugi.html [R=301,L,NC]
+    RewriteRule ^bezplatenGrob\.html$ /bezplaten-grob.html [R=301,L,NC]
+    RewriteRule ^hladilenTransport\.html$ /hladilen-transport.html [R=301,L,NC]
+    RewriteRule ^kremaciq\.html$ /krematsiya.html [R=301,L,NC]
+    RewriteRule ^kremaciqCena\.html$ /krematsiya.html [R=301,L,NC]
+    RewriteRule ^pogrebenieCena\.html$ /pogrebenie.html [R=301,L,NC]
+    RewriteRule ^smartVBolnica\.html$ /smrten-sluchay.html [R=301,L,NC]
+    RewriteRule ^smartVDomashniUslovia\.html$ /smrten-sluchay.html [R=301,L,NC]
+    RewriteRule ^smartVHospisIliDom\.html$ /smrten-sluchay.html [R=301,L,NC]
+</IfModule>
