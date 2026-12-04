@@ -3623,11 +3623,12 @@ a {
     color: var(--valdon-cream);
 }
 
-.valdon-offer-price {
-    margin: 0.9rem 0 0;
+.valdon-keturing-extra p.valdon-offer-price {
+    margin: 1.05rem 0 0;
     font-family: var(--font-serif);
-    font-size: 1.55rem;
+    font-size: 2.25rem;
     font-weight: 600;
+    line-height: 1.1;
     color: var(--valdon-gold-light);
 }
 

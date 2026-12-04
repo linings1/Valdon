@@ -13,4 +13,11 @@
     RewriteRule ^contact\.html$ /kontakti.html [R=301,L,NC]
     RewriteRule ^services\.html$ /uslugi.html [R=301,L,NC]
     RewriteRule ^bezplatenGrob\.html$ /bezplaten-grob.html [R=301,L,NC]
+    RewriteRule ^hladilenTransport\.html$ /hladilen-transport.html [R=301,L,NC]
+    RewriteRule ^kremaciq\.html$ /krematsiya.html [R=301,L,NC]
+    RewriteRule ^kremaciqCena\.html$ /krematsiya.html [R=301,L,NC]
+    RewriteRule ^pogrebenieCena\.html$ /pogrebenie.html [R=301,L,NC]
+    RewriteRule ^smartVBolnica\.html$ /smrten-sluchay.html [R=301,L,NC]
+    RewriteRule ^smartVDomashniUslovia\.html$ /smrten-sluchay.html [R=301,L,NC]
+    RewriteRule ^smartVHospisIliDom\.html$ /smrten-sluchay.html [R=301,L,NC]
 </IfModule>

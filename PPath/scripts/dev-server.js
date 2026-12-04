@@ -18,6 +18,13 @@ function redirectFor(urlPath) {
     '/contact.html': '/kontakti.html',
     '/services.html': '/uslugi.html',
     '/bezplatengrob.html': '/bezplaten-grob.html',
+    '/hladilentransport.html': '/hladilen-transport.html',
+    '/kremaciq.html': '/krematsiya.html',
+    '/kremaciqcena.html': '/krematsiya.html',
+    '/pogrebeniecena.html': '/pogrebenie.html',
+    '/smartvbolnica.html': '/smrten-sluchay.html',
+    '/smartvdomashniuslovia.html': '/smrten-sluchay.html',
+    '/smartvhospisilidom.html': '/smrten-sluchay.html',
   };
   return map[key] || map[path];
 }
